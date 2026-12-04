@@ -196,13 +196,16 @@ math.html
 
 ## OUTPUT
 Adding student
-![alt text](<Screenshot 2026-12-04 095710.png>)
+<img width="1176" height="692" alt="Screenshot 2026-12-04 095710" src="https://github.com/user-attachments/assets/43f37d41-1964-4ab5-9fb2-c25826dbabba" />
+
 
 Updating student
-![alt text](<Screenshot 2026-12-04 095813.png>)
+<img width="1060" height="691" alt="Screenshot 2026-12-04 095813" src="https://github.com/user-attachments/assets/a7d43a67-e0d7-4755-92c6-c1af6b066208" />
+
 
 Deleting student
-![alt text](<Screenshot 2026-12-04 095835.png>)
+<img width="1052" height="633" alt="Screenshot 2026-12-04 095835" src="https://github.com/user-attachments/assets/918754b0-8859-4166-9d2b-b2913431cd3a" />
+
 
 
 ## RESULT
